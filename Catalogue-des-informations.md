@@ -26,10 +26,10 @@
 
 # Relations entre objets
 
-Les vestiges matériel composent les fait archéologique
-Les vestiges matériel produisent des traces d'interactions
-La catégorie typologique de vestige définit le fait archéologique
-La répartition spatiale du fait archéologique est composé par les vestiges matériel
-Les faits archéologiques définissent le type de structure d'occupation
-Le nom technique définit le nom du site
-Le vestige matériel provient d'une mission lunaire
+* Les vestiges matériel composent les fait archéologique
+* Les vestiges matériel produisent des traces d'interactions
+* La catégorie typologique de vestige définit le fait archéologique
+* La répartition spatiale du fait archéologique est composé par les vestiges matériel
+* Les faits archéologiques définissent le type de structure d'occupation
+* Le nom technique définit le nom du site
+* Le vestige matériel provient d'une mission lunaire
