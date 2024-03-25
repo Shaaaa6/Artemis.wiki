@@ -12,3 +12,6 @@ Création d'un catalogue regroupant les vestiges matériels par structure et inc
 1. Catalogue des périmètres archéologiques avec leurs structures apparentés 
 2. Récupération des informations sur les localisations, et définir le niveaux de précisions pour celles-ci (localisation du périmètre, de la structure ou du vestige?)
 3. Ajout des missions : Chandrayaan 3 (Inde, atterrisseur, 2023), Luna 25 (Russie, impacteur, 2023), SLIM (Japon, atterrisseur, 2024), Nova-C (USA, atterrisseur, 2024)
+
+## Nouveaux questionnements : 
+* Comment inclure les traces dans le modèle analytique ?
