@@ -4,4 +4,5 @@
 ### Modèle conceptuel, deuxième version
 [Diagramme Artémis.17.03.pdf](https://github.com/Shaaaa6/Artemis/files/14627210/Diagramme.Artemis.17.03.pdf)
 
-![Diagramme Artémis drawio](https://github.com/Shaaaa6/Artemis/assets/160629249/1c9347aa-aad2-4c04-b1b4-c5a58e92300b)
+### Modèle conceptuel, troisième version
+![Artemis 28 04 drawio](https://github.com/Shaaaa6/Artemis/assets/160629249/bb4c32ca-665e-4f6f-80c7-e6b4a7353648)
