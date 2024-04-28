@@ -6,7 +6,7 @@
 [Diagramme Artémis.17.03.pdf](https://github.com/Shaaaa6/Artemis/files/14627210/Diagramme.Artemis.17.03.pdf)
 
 ### Modèle conceptuel, troisième version
-![Artemis 28 04 drawio](https://github.com/Shaaaa6/Artemis/assets/160629249/bb4c32ca-665e-4f6f-80c7-e6b4a7353648)
+![Artémis 28 04 drawio](https://github.com/Shaaaa6/Artemis/assets/160629249/d21ca792-4cde-45a5-979d-24c1f3ce9f69)
 
 # Comentaire 
-L'analyse analytique des vestiges matériels anthropiques a conduit à la création de catégories fonctionnelles et typologiques permettant leur classification. Ainsi, la catégorie typologique dépend 
+L'analyse analytique des vestiges matériels anthropiques a conduit à la création de catégories fonctionnelles et typologiques permettant leur classification. Ainsi, la catégorie typologique dépend de la catégorie fonctionnelle attribué à l'objet. 
