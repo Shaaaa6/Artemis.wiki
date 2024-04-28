@@ -1,6 +1,6 @@
 # Définitions 
 
-## Charge utile 
+### Charge utile 
 Ce terme désigne les instruments destinés à accomplir l’objectif principal d’une mission, indépendamment des autres éléments qui composent l’engin spatial.
 
 ## Périmètre archéologique 
