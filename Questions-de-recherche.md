@@ -15,3 +15,4 @@ Création d'un catalogue regroupant les vestiges matériels par structure et inc
 
 ## Nouveaux questionnements : 
 * Comment inclure les traces dans le modèle analytique ?
+* Quelles méthodes peuvent être utilisés pour l'étude à distance ?
